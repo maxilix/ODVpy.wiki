@@ -9,7 +9,7 @@ Note that `data` always starts with `section_version  int32;`
 
 Here are the different sections of each dvd file (in order):
 
-| section Name | Meaning       | Version<br/>(steam released) | Contains                           |
+| section Name | Meaning       | Version<br/>(steam release)  | Contains                           |
 |--------------|---------------|------------------------------|------------------------------------|
 | MISC         | Miscellaneous | 6                            | Generic parameters                 |
 | BGND         | Background    | 4                            | Minimap image                      |
