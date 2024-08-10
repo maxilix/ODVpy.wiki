@@ -2,7 +2,7 @@
 
 `MOVE` section contains two type of information :
 * accessible areas and obstacles definition (as polygons)
-* pathfinders data (as graph)
+* pathfinders data (as graphs)
 
 
 # Data Structure
